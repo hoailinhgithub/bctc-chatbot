@@ -1,0 +1,87 @@
+# Tầng ngữ nghĩa: định nghĩa 10 chỉ số tài chính.
+# Đây là NGUỒN DUY NHẤT của công thức: load_db.py sinh view v_ratios từ file này,
+# và chatbot đưa file này vào prompt để LLM biết chỉ số nào có sẵn.
+#
+# Mỗi vế là một chỉ tiêu (statement, code). average: true = bình quân đầu kỳ và cuối kỳ
+# (trung bình năm t và năm t-1), nên chỉ tính được khi có số năm trước.
+# type: ratio = tử / mẫu;  growth = tử năm t / tử năm t-1 - 1.
+
+ratios:
+  - name: roe
+    label: ROE (lợi nhuận trên vốn chủ sở hữu)
+    type: ratio
+    unit: percent
+    numerator:
+      statement: KQKD
+      code: "61"
+      # Công ty không có cổ đông không kiểm soát thì BCTC không in dòng 61, 62 (và 429 ở CDKT).
+      # Khi đó 62 = 0 nên 61 = 60: dùng mã 60. Chỉ thay khi KHÔNG có cả 62 lẫn 429 cùng năm,
+      # để trường hợp OCR sót dòng 61 ở công ty có cổ đông thiểu số không bị tính sai.
+      fallback: {statement: KQKD, code: "60"}
+      fallback_if_absent: [{statement: KQKD, code: "62"}, {statement: CDKT, code: "429"}]
+    denominator: {statement: CDKT, code: "400", average: true}
+    note: >-
+      Đơn giản hóa, dùng toàn bộ vốn chủ sở hữu (gồm cả lợi ích cổ đông không kiểm soát).
+      Công ty không có cổ đông không kiểm soát (không in mã 61, 62, 429) thì tử số là mã 60.
+
+  - name: roa
+    label: ROA (lợi nhuận trên tổng tài sản)
+    type: ratio
+    unit: percent
+    numerator: {statement: KQKD, code: "60"}
+    denominator: {statement: CDKT, code: "270", average: true}
+
+  - name: gross_margin
+    label: Biên lợi nhuận gộp
+    type: ratio
+    unit: percent
+    numerator: {statement: KQKD, code: "20"}
+    denominator: {statement: KQKD, code: "10"}
+
+  - name: net_margin
+    label: Biên lợi nhuận ròng
+    type: ratio
+    unit: percent
+    numerator: {statement: KQKD, code: "60"}
+    denominator: {statement: KQKD, code: "10"}
+
+  - name: revenue_growth
+    label: Tăng trưởng doanh thu thuần
+    type: growth
+    unit: percent
+    numerator: {statement: KQKD, code: "10"}
+
+  - name: current_ratio
+    label: Hệ số thanh toán hiện hành
+    type: ratio
+    unit: times
+    numerator: {statement: CDKT, code: "100"}
+    denominator: {statement: CDKT, code: "310"}
+
+  - name: debt_to_equity
+    label: Nợ phải trả / Vốn chủ sở hữu
+    type: ratio
+    unit: times
+    numerator: {statement: CDKT, code: "300"}
+    denominator: {statement: CDKT, code: "400"}
+
+  - name: asset_turnover
+    label: Vòng quay tổng tài sản
+    type: ratio
+    unit: times
+    numerator: {statement: KQKD, code: "10"}
+    denominator: {statement: CDKT, code: "270", average: true}
+
+  - name: cash_ratio_to_assets
+    label: Tỷ trọng tiền trên tổng tài sản
+    type: ratio
+    unit: percent
+    numerator: {statement: CDKT, code: "110"}
+    denominator: {statement: CDKT, code: "270"}
+
+  - name: earnings_quality
+    label: Chất lượng lợi nhuận (dòng tiền kinh doanh / lợi nhuận sau thuế)
+    type: ratio
+    unit: times
+    numerator: {statement: LCTT, code: "20"}
+    denominator: {statement: KQKD, code: "60"}

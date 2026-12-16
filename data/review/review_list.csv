@@ -1,0 +1,44 @@
+ticker,statement,item_code,fiscal_year,reason,page,ocr_raw,image
+DHG,LCTT,20,2025,ràng buộc 50=20+30+40 lệch 2907.4%,11,1.212.967.705.385,data/review/DHG_LCTT_20_p11_y1142.png
+DHG,LCTT,30,2025,ràng buộc 50=20+30+40 lệch 2907.4%,11,811.731.248.972,data/review/DHG_LCTT_30_p11_y1480.png
+DHG,LCTT,40,2025,ràng buộc 50=20+30+40 lệch 2907.4%,11,,data/review/DHG_LCTT_40_p11_y1684.png
+DHG,LCTT,50,2025,ràng buộc 50=20+30+40 lệch 2907.4%; ràng buộc 70=50+60+61 lệch 0.2%,11,67.324.327.943,data/review/DHG_LCTT_50_p11_y1750.png
+DHG,LCTT,60,2025,ràng buộc 70=50+60+61 lệch 0.2%,11,62.857.547.612,data/review/DHG_LCTT_60_p11_y1819.png
+DHG,LCTT,61,2025,ràng buộc 70=50+60+61 lệch 0.2%; KHÔNG có dòng này trong kết quả OCR,,,
+DHG,LCTT,70,2025,ràng buộc 70=50+60+61 lệch 0.2%,11,129.895.664.996,data/review/DHG_LCTT_70_p11_y1956.png
+GAS,CDKT,270,2025,ràng buộc 270=440 lệch 100.0%,9,93.568.198.109.790,data/review/GAS_CDKT_270_p9_y2064.png
+GAS,CDKT,440,2025,không đọc được số; ràng buộc 270=440 lệch 100.0%,10,93568.198.109.790,data/review/GAS_CDKT_440_p10_y1661.png
+HAH,CDKT,270,2025,ràng buộc 270=440 lệch 100.0%,11,8.713.614.967.858,data/review/HAH_CDKT_270_p11_y1618.png
+HAH,CDKT,440,2025,ràng buộc 270=440 lệch 100.0%,12,,data/review/HAH_CDKT_440_p12_y1734.png
+HAH,KQKD,31,2024,ràng buộc 40=31-32 lệch 342.4%,13,7.630.036.114,data/review/HAH_KQKD_31_p13_y999.png
+HAH,KQKD,32,2024,không đọc được số; ràng buộc 40=31-32 lệch 342.4%,13,10.777.253.0,data/review/HAH_KQKD_32_p13_y1037.png
+HAH,KQKD,40,2024,ràng buộc 40=31-32 lệch 342.4%,13,(3.147.216.900),data/review/HAH_KQKD_40_p13_y1075.png
+HAH,KQKD,50,2024,không đọc được số; ràng buộc 60=50-51-52 lệch 100.0%,13,977.289.020.38,data/review/HAH_KQKD_50_p13_y1114.png
+HAH,KQKD,50,2025,ràng buộc 60=50-51-52 lệch 23.0%,13,1.723.536.488.865,data/review/HAH_KQKD_50_p13_y1114.png
+HAH,KQKD,51,2024,ràng buộc 60=50-51-52 lệch 100.0%; KHÔNG có dòng này trong kết quả OCR,,,
+HAH,KQKD,51,2025,ràng buộc 60=50-51-52 lệch 23.0%; KHÔNG có dòng này trong kết quả OCR,,,
+HAH,KQKD,52,2024,ràng buộc 60=50-51-52 lệch 100.0%; KHÔNG có dòng này trong kết quả OCR,,,
+HAH,KQKD,52,2025,ràng buộc 60=50-51-52 lệch 23.0%; KHÔNG có dòng này trong kết quả OCR,,,
+HAH,KQKD,60,2024,ràng buộc 60=50-51-52 lệch 100.0%,13,800.226.211.464,data/review/HAH_KQKD_60_p13_y1244.png
+HAH,KQKD,60,2025,ràng buộc 60=50-51-52 lệch 23.0%,13,1.400.895.156.847,data/review/HAH_KQKD_60_p13_y1244.png
+KDH,CDKT,270,2025,ràng buộc 270=440 lệch 100.0%,10,34.074.020.087,data/review/KDH_CDKT_270_p10_y1488.png
+KDH,CDKT,440,2025,ràng buộc 270=440 lệch 100.0%,11,,data/review/KDH_CDKT_440_p11_y1620.png
+KDH,KQKD,70,2024,không đọc được số,12,"0,72",data/review/KDH_KQKD_70_p12_y1647.png
+KDH,KQKD,70,2025,không đọc được số,12,"0,87",data/review/KDH_KQKD_70_p12_y1647.png
+KDH,KQKD,71,2024,không đọc được số,12,"0,72",data/review/KDH_KQKD_71_p12_y1675.png
+KDH,KQKD,71,2025,không đọc được số,12,"0,87",data/review/KDH_KQKD_71_p12_y1675.png
+PNJ,KQKD,10,2024,ràng buộc 20=10-11 lệch 466.8%,10,37.822.837.171.385,data/review/PNJ_KQKD_10_p10_y639.png
+PNJ,KQKD,11,2024,không đọc được số; ràng buộc 20=10-11 lệch 466.8%,10,31.149.334.531.19,data/review/PNJ_KQKD_11_p10_y738.png
+PNJ,KQKD,20,2024,ràng buộc 20=10-11 lệch 466.8%,10,6.673.502.640.192,data/review/PNJ_KQKD_20_p10_y803.png
+PNJ,LCTT,70,2025,không đọc được số,11,7.0,data/review/PNJ_LCTT_70_p11_y1744.png
+SAB,KQKD,01,2025,không đọc được số; ràng buộc 10=01-02 lệch 101.4%,12,3226.249.006.889.260,data/review/SAB_KQKD_01_p12_y579.png
+SAB,KQKD,02,2025,ràng buộc 10=01-02 lệch 101.4%,12,360.814.661.139,data/review/SAB_KQKD_02_p12_y655.png
+SAB,KQKD,10,2025,ràng buộc 10=01-02 lệch 101.4%,12,25.888.192.228.121,data/review/SAB_KQKD_10_p12_y737.png
+VHM,CDKT,226,2024,không đọc được số,15,(2413),data/review/VHM_CDKT_226_p15_y894.png
+VHM,CDKT,253,2025,không đọc được số,15,12222.096,data/review/VHM_CDKT_253_p15_y1370.png
+VHM,LCTT,02,2025,không đọc được số,20,2298.141,data/review/VHM_LCTT_02_p20_y643.png
+VNM,CDKT,300,2024,ràng buộc 440=300+400 lệch 1271.6%,9,18.874.658.707.398,data/review/VNM_CDKT_300_p9_y535.png
+VNM,CDKT,400,2024,ràng buộc 400=410+430 lệch 95.1%; ràng buộc 440=300+400 lệch 1271.6%,9,736.174.402.829.663,data/review/VNM_CDKT_400_p9_y1192.png
+VNM,CDKT,410,2024,ràng buộc 400=410+430 lệch 95.1%,9,36.174.402.829.663,data/review/VNM_CDKT_410_p9_y1263.png
+VNM,CDKT,430,2024,ràng buộc 400=410+430 lệch 95.1%; KHÔNG có dòng này trong kết quả OCR,,,
+VNM,CDKT,440,2024,ràng buộc 440=300+400 lệch 1271.6%,9,55.049.061.537.061,data/review/VNM_CDKT_440_p9_y1692.png

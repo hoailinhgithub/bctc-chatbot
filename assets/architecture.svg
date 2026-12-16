@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 920" width="1400" height="920" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
+    </marker>
+    <marker id="arrowP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#9673a6"/>
+    </marker>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="140%">
+      <feDropShadow dx="2" dy="2" stdDeviation="1.5" flood-color="#000" flood-opacity="0.18"/>
+    </filter>
+    <style>
+      .box  { stroke-width: 1.5; filter: url(#shadow); }
+      .t    { font-size: 13px; fill: #222; text-anchor: middle; }
+      .tb   { font-size: 14px; font-weight: bold; fill: #111; text-anchor: middle; }
+      .ts   { font-size: 11.5px; fill: #444; text-anchor: middle; }
+      .lbl  { font-size: 12px; fill: #333; font-style: italic; }
+      .edge { stroke: #333; stroke-width: 1.6; fill: none; marker-end: url(#arrow); }
+      .dash { stroke: #9673a6; stroke-width: 1.6; fill: none; stroke-dasharray: 6 4; marker-end: url(#arrowP); }
+      .lane { fill: #fbfbfb; stroke: #666; stroke-width: 1.5; }
+      .laneh{ stroke: #666; stroke-width: 1.5; }
+      .lanet{ font-size: 15px; font-weight: bold; fill: #fff; }
+    </style>
+  </defs>
+
+  <rect width="1400" height="920" fill="#ffffff"/>
+  <text x="700" y="34" class="tb" style="font-size:20px">Kiến trúc hệ thống hỏi đáp Báo cáo tài chính (Text-to-SQL)</text>
+
+  <!-- ============ LANE 1: PIPELINE DỮ LIỆU ============ -->
+  <rect x="20" y="55" width="1360" height="290" rx="6" class="lane"/>
+  <path d="M26,55 h1348 a6,6 0 0 1 6,6 v24 h-1360 v-24 a6,6 0 0 1 6,-6 z" fill="#d79b00" class="laneh"/>
+  <text x="36" y="76" class="lanet">① PIPELINE DỮ LIỆU  ·  chạy một lần trên máy phát triển</text>
+
+  <!-- PDF (document shape) -->
+  <path d="M50,125 h125 l25,25 v70 q-37,14 -75,0 t-75,0 z" fill="#f5f5f5" stroke="#666" class="box"/>
+  <path d="M175,125 v25 h25" fill="none" stroke="#666" stroke-width="1.5"/>
+  <text x="125" y="160" class="tb">PDF BCTC</text>
+  <text x="125" y="180" class="ts">15 doanh nghiệp</text>
+  <text x="125" y="196" class="ts">11 file dạng scan</text>
+
+  <!-- OCR -->
+  <rect x="240" y="130" width="160" height="80" rx="10" fill="#ffe6cc" stroke="#d79b00" class="box"/>
+  <text x="320" y="160" class="tb">OCR</text>
+  <text x="320" y="179" class="ts">PaddleOCR (CPU)</text>
+  <text x="320" y="195" class="ts">dò trang · chỉnh nghiêng</text>
+
+  <!-- Dựng bảng -->
+  <rect x="440" y="130" width="160" height="80" rx="10" fill="#ffe6cc" stroke="#d79b00" class="box"/>
+  <text x="520" y="160" class="tb">Dựng bảng</text>
+  <text x="520" y="179" class="ts">theo vị trí cột</text>
+  <text x="520" y="195" class="ts">tên · mã số · số 2 kỳ</text>
+
+  <!-- Chuẩn hóa -->
+  <rect x="640" y="130" width="160" height="80" rx="10" fill="#ffe6cc" stroke="#d79b00" class="box"/>
+  <text x="720" y="160" class="tb">Chuẩn hóa</text>
+  <text x="720" y="179" class="ts">số kiểu VN → tỷ đồng</text>
+  <text x="720" y="195" class="ts">gắn mã Thông tư 200</text>
+
+  <!-- Ràng buộc kế toán (diamond) -->
+  <path d="M900,115 L970,170 L900,225 L830,170 z" fill="#d5e8d4" stroke="#82b366" class="box"/>
+  <text x="900" y="164" class="tb" style="font-size:13px">Ràng buộc</text>
+  <text x="900" y="180" class="tb" style="font-size:13px">kế toán</text>
+  <text x="900" y="196" class="ts">lệch ≤ 0,1%</text>
+
+  <!-- Sửa tay -->
+  <rect x="805" y="265" width="190" height="56" rx="10" fill="#f8cecc" stroke="#b85450" class="box"/>
+  <text x="900" y="288" class="tb" style="font-size:13px">Sửa tay có ghi vết</text>
+  <text x="900" y="306" class="ts">ảnh đối chiếu · corrections.csv</text>
+
+  <!-- semantic_layer.yaml (document shape) -->
+  <path d="M1020,100 h120 l15,15 v35 q-34,12 -68,0 t-67,0 z" fill="#f5f5f5" stroke="#666" class="box"/>
+  <path d="M1140,100 v15 h15" fill="none" stroke="#666" stroke-width="1.5"/>
+  <text x="1087" y="122" class="t" style="font-weight:bold">semantic_layer</text>
+  <text x="1087" y="138" class="ts">.yaml · 10 chỉ số</text>
+
+  <!-- SQLite (cylinder) -->
+  <path d="M1200,160 v120 a70,14 0 0 0 140,0 v-120" fill="#fff2cc" stroke="#d6b656" class="box"/>
+  <ellipse cx="1270" cy="160" rx="70" ry="14" fill="#fff2cc" stroke="#d6b656" stroke-width="1.5"/>
+  <text x="1270" y="198" class="tb">SQLite · bctc.db</text>
+  <text x="1270" y="218" class="ts">companies · line_items</text>
+  <text x="1270" y="234" class="ts">item_dictionary</text>
+  <text x="1270" y="254" class="ts">view v_ratios</text>
+  <text x="1270" y="269" class="ts">(10 chỉ số tính bằng SQL)</text>
+
+  <!-- edges lane 1 -->
+  <path d="M200,170 H238" class="edge"/>
+  <path d="M400,170 H438" class="edge"/>
+  <path d="M600,170 H638" class="edge"/>
+  <path d="M800,170 H828" class="edge"/>
+  <path d="M970,170 H1198" class="edge"/>
+  <text x="1000" y="190" class="lbl">đạt → nạp dữ liệu</text>
+  <path d="M900,225 V263" class="edge"/>
+  <text x="908" y="249" class="lbl">ô sai</text>
+  <path d="M805,293 H720 V212" class="edge"/>
+  <text x="732" y="285" class="lbl">áp dụng lại</text>
+  <path d="M1155,125 H1270 V144" class="edge"/>
+  <text x="1170" y="118" class="lbl">sinh view</text>
+
+  <!-- ============ LANE 2: ỨNG DỤNG HỎI ĐÁP ============ -->
+  <rect x="20" y="370" width="1360" height="480" rx="6" class="lane"/>
+  <path d="M26,370 h1348 a6,6 0 0 1 6,6 v24 h-1360 v-24 a6,6 0 0 1 6,-6 z" fill="#6c8ebf" class="laneh"/>
+  <text x="36" y="391" class="lanet">② ỨNG DỤNG HỎI ĐÁP  ·  đóng gói Docker</text>
+
+  <!-- Người dùng -->
+  <circle cx="68" cy="472" r="12" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.5"/>
+  <path d="M46,512 q0,-26 22,-26 q22,0 22,26 z" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.5"/>
+  <text x="68" y="532" class="ts">Người dùng</text>
+
+  <!-- Streamlit -->
+  <rect x="130" y="450" width="150" height="80" rx="10" fill="#dae8fc" stroke="#6c8ebf" class="box"/>
+  <text x="205" y="483" class="tb">Giao diện</text>
+  <text x="205" y="502" class="ts">Streamlit</text>
+  <text x="205" y="517" class="ts">giới hạn câu hỏi / phiên</text>
+
+  <!-- LLM 1 -->
+  <rect x="340" y="450" width="170" height="80" rx="10" fill="#e1d5e7" stroke="#9673a6" class="box"/>
+  <text x="425" y="478" class="tb">① LLM phân loại</text>
+  <text x="425" y="496" class="tb">và sinh SQL</text>
+  <text x="425" y="514" class="ts">schema + tầng ngữ nghĩa</text>
+
+  <!-- sql_guard -->
+  <rect x="565" y="450" width="150" height="80" rx="10" fill="#d5e8d4" stroke="#82b366" class="box"/>
+  <text x="640" y="480" class="tb">sql_guard</text>
+  <text x="640" y="499" class="ts">sqlglot: chỉ SELECT,</text>
+  <text x="640" y="514" class="ts">chỉ bảng được phép</text>
+
+  <!-- Chạy SQL -->
+  <rect x="770" y="450" width="160" height="80" rx="10" fill="#d5e8d4" stroke="#82b366" class="box"/>
+  <text x="850" y="480" class="tb">Chạy SQL</text>
+  <text x="850" y="499" class="ts">database mở</text>
+  <text x="850" y="514" class="ts">chế độ chỉ đọc</text>
+
+  <!-- Định dạng số -->
+  <rect x="985" y="450" width="160" height="80" rx="10" fill="#dae8fc" stroke="#6c8ebf" class="box"/>
+  <text x="1065" y="482" class="tb">Định dạng số</text>
+  <text x="1065" y="501" class="ts">bằng code, không qua LLM</text>
+  <text x="1065" y="516" class="ts">(1.234,56 tỷ đồng · %)</text>
+
+  <!-- Hỏi lại / từ chối -->
+  <rect x="340" y="572" width="170" height="52" rx="10" fill="#f5f5f5" stroke="#666" class="box"/>
+  <text x="425" y="594" class="t" style="font-weight:bold">Hỏi lại / từ chối</text>
+  <text x="425" y="611" class="ts">mơ hồ · ngoài phạm vi</text>
+
+  <!-- LLM 2 -->
+  <rect x="985" y="640" width="160" height="80" rx="10" fill="#e1d5e7" stroke="#9673a6" class="box"/>
+  <text x="1065" y="668" class="tb">② LLM viết</text>
+  <text x="1065" y="686" class="tb">câu trả lời</text>
+  <text x="1065" y="704" class="ts">chỉ chép số có sẵn</text>
+
+  <!-- Kiểm tra số (diamond) -->
+  <path d="M800,625 L900,680 L800,735 L700,680 z" fill="#d5e8d4" stroke="#82b366" class="box"/>
+  <text x="800" y="672" class="tb" style="font-size:13px">Mọi con số có trong</text>
+  <text x="800" y="690" class="tb" style="font-size:13px">kết quả SQL?</text>
+
+  <!-- Câu trả lời -->
+  <rect x="510" y="645" width="140" height="70" rx="10" fill="#d5e8d4" stroke="#82b366" class="box"/>
+  <text x="580" y="672" class="tb">Câu trả lời</text>
+  <text x="580" y="690" class="ts">+ nguồn: mã số,</text>
+  <text x="580" y="705" class="ts">báo cáo, file, trang</text>
+
+  <!-- Bảng gốc -->
+  <rect x="720" y="772" width="160" height="52" rx="10" fill="#f8cecc" stroke="#b85450" class="box"/>
+  <text x="800" y="794" class="t" style="font-weight:bold">Trả bảng kết quả gốc</text>
+  <text x="800" y="811" class="ts">thay cho câu văn của LLM</text>
+
+  <!-- LLM API (cloud) -->
+  <path d="M1215,705 a28,28 0 0 1 2,-55 a38,38 0 0 1 70,-15 a32,32 0 0 1 55,22 a25,25 0 0 1 -5,48 z" fill="#e1d5e7" stroke="#9673a6" stroke-dasharray="5 3" class="box"/>
+  <text x="1280" y="667" class="tb" style="font-size:13px">LLM API</text>
+  <text x="1280" y="684" class="ts">OpenAI hoặc Gemini</text>
+  <text x="1280" y="698" class="ts">(chọn qua .env)</text>
+
+  <!-- edges lane 2 -->
+  <path d="M92,490 H128" class="edge"/>
+  <path d="M280,490 H338" class="edge"/>
+  <path d="M510,490 H563" class="edge"/>
+  <text x="514" y="482" class="lbl">trả lời được</text>
+  <path d="M715,490 H768" class="edge"/>
+  <text x="721" y="482" class="lbl">hợp lệ</text>
+  <path d="M930,490 H983" class="edge"/>
+  <path d="M1065,530 V638" class="edge"/>
+  <path d="M985,680 H902" class="edge"/>
+  <path d="M700,680 H652" class="edge"/>
+  <text x="664" y="672" class="lbl">có</text>
+  <path d="M800,735 V770" class="edge"/>
+  <text x="808" y="758" class="lbl">không</text>
+
+  <!-- tự sửa SQL -->
+  <path d="M820,450 V428 H460 V448" class="edge"/>
+  <text x="560" y="421" class="lbl">lỗi SQL → gửi lỗi cho LLM sửa (tối đa 2 lần)</text>
+
+  <!-- DB -> chạy SQL -->
+  <path d="M1270,294 V410 H880 V448" class="edge"/>
+  <text x="1010" y="403" class="lbl">truy vấn chỉ đọc (mode=ro)</text>
+
+  <!-- nhánh từ chối -->
+  <path d="M425,530 V570" class="edge"/>
+  <text x="418" y="556" class="lbl" text-anchor="end">mơ hồ / ngoài phạm vi</text>
+
+  <!-- trả về giao diện -->
+  <path d="M340,598 H255 V532" class="edge"/>
+  <path d="M510,680 H215 V532" class="edge"/>
+  <path d="M720,798 H175 V532" class="edge"/>
+
+  <!-- gọi LLM API -->
+  <path d="M1213,690 L1147,684" class="dash"/>
+  <path d="M1280,635 V548 H490 V532" class="dash"/>
+
+  <!-- ============ CHÚ THÍCH ============ -->
+  <g transform="translate(40,875)" font-size="12.5" fill="#333">
+    <rect x="0" y="0" width="16" height="16" rx="3" fill="#ffe6cc" stroke="#d79b00"/><text x="22" y="13">Trích xuất dữ liệu</text>
+    <rect x="160" y="0" width="16" height="16" rx="3" fill="#d5e8d4" stroke="#82b366"/><text x="182" y="13">Kiểm tra · an toàn</text>
+    <rect x="330" y="0" width="16" height="16" rx="3" fill="#e1d5e7" stroke="#9673a6"/><text x="352" y="13">Bước gọi LLM</text>
+    <rect x="470" y="0" width="16" height="16" rx="3" fill="#dae8fc" stroke="#6c8ebf"/><text x="492" y="13">Giao diện · xử lý bằng code</text>
+    <rect x="680" y="0" width="16" height="16" rx="3" fill="#fff2cc" stroke="#d6b656"/><text x="702" y="13">Lưu trữ</text>
+    <rect x="780" y="0" width="16" height="16" rx="3" fill="#f8cecc" stroke="#b85450"/><text x="802" y="13">Can thiệp · dự phòng</text>
+    <line x1="960" y1="8" x2="1000" y2="8" stroke="#9673a6" stroke-width="1.6" stroke-dasharray="6 4"/><text x="1008" y="13">Gọi API bên ngoài</text>
+  </g>
+</svg>

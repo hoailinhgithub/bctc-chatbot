@@ -1,0 +1,6 @@
+ticker,statement,item_code,fiscal_year,page,raw,error
+VHM,CDKT,226,2024,15,(2413),Không đúng mẫu số: '(2413)'
+KDH,KQKD,70,2025,12,"0,87","Không đúng mẫu số: '0,87'"
+KDH,KQKD,70,2024,12,"0,72","Không đúng mẫu số: '0,72'"
+KDH,KQKD,71,2025,12,"0,87","Không đúng mẫu số: '0,87'"
+KDH,KQKD,71,2024,12,"0,72","Không đúng mẫu số: '0,72'"

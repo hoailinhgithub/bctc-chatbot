@@ -1,0 +1,49 @@
+{
+  "E1_page_coverage": {
+    "complete": 15,
+    "total": 15,
+    "missing": {}
+  },
+  "E2_constraint_pass": {
+    "passed": 573,
+    "checked": 576,
+    "rate": 0.9948,
+    "by_ticker": {
+      "DCM": "39/39",
+      "DHG": "36/37",
+      "FPT": "39/39",
+      "GAS": "39/39",
+      "HAH": "37/39",
+      "HPG": "39/39",
+      "KDH": "39/39",
+      "MSN": "39/39",
+      "MWG": "39/39",
+      "PLX": "39/39",
+      "PNJ": "39/39",
+      "REE": "39/39",
+      "SAB": "39/39",
+      "VHM": "39/39",
+      "VNM": "32/32"
+    }
+  },
+  "E3_readable_cells": {
+    "unreadable": 5,
+    "cells": 3699,
+    "rate": 0.9986
+  },
+  "E4_manual_corrections": {
+    "applied": 12,
+    "added": 0,
+    "not_applied": 0
+  },
+  "E6_extract_warnings": {
+    "code_dropped": 54,
+    "two_numbers_same_cell": 33,
+    "code_unreadable": 6,
+    "code_repaired": 5,
+    "number_outside_columns": 2,
+    "value_columns_not_found": 1,
+    "number_without_code": 1
+  },
+  "rows_extracted": 1885
+}

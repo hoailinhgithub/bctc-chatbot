@@ -1,0 +1,103 @@
+ticker,statement,page,issue,detail
+HPG,CDKT,9,code_dropped,"418 y=1432 (sai thứ tự, chồng mã khác)"
+VNM,KQKD,10,code_dropped,"00 y=1611 (sai thứ tự, chồng mã khác)"
+VNM,KQKD,10,code_dropped,"60 y=1573 (sai thứ tự, chồng mã khác)"
+VNM,KQKD,10,code_dropped,"50 y=1399 (sai thứ tự, chồng mã khác)"
+VNM,KQKD,10,code_dropped,"50 y=1362 (sai thứ tự, chồng mã khác)"
+VNM,KQKD,10,code_dropped,"20 y=773 (sai thứ tự, chồng mã khác)"
+VNM,KQKD,10,code_dropped,"10 y=677 (sai thứ tự, chồng mã khác)"
+VNM,KQKD,10,code_dropped,"10 y=637 (sai thứ tự, chồng mã khác)"
+VNM,KQKD,11,code_dropped,"60 y=517 (sai thứ tự, chồng mã khác)"
+VNM,LCTT,12,code_dropped,"20 y=1442 (sai thứ tự, chồng mã khác)"
+VNM,LCTT,12,code_dropped,"00 y=1063 (sai thứ tự, chồng mã khác)"
+VNM,LCTT,13,code_dropped,"30 y=1023 (sai thứ tự, chồng mã khác)"
+SAB,CDKT,8,code_dropped,"100 y=604 (sai thứ tự, chồng mã khác)"
+SAB,CDKT,9,code_unreadable,y=520
+SAB,CDKT,11,code_dropped,"440 y=1167 (sai thứ tự, chồng mã khác)"
+SAB,CDKT,11,code_dropped,"140 y=1129 (sai thứ tự, chồng mã khác)"
+SAB,CDKT,11,two_numbers_same_cell,411: 12.825.623.720.000 | 12.825.623.720.000
+SAB,CDKT,11,two_numbers_same_cell,411: 12.825.623.720.000 | 12.825.623.720.000
+SAB,CDKT,11,two_numbers_same_cell,421: 7.047.144.144.801 | 2.792.178.669.406
+SAB,CDKT,11,two_numbers_same_cell,421: 9.217.801.321.446 | 5.021.305.707.207
+SAB,KQKD,12,code_dropped,"10 y=1483 (sai thứ tự, chồng mã khác)"
+SAB,KQKD,12,code_unreadable,y=1565
+SAB,LCTT,14,code_dropped,"20 y=1670 (sai thứ tự, chồng mã khác)"
+SAB,LCTT,14,code_dropped,"20 y=1627 (sai thứ tự, chồng mã khác)"
+SAB,LCTT,14,code_dropped,"08 y=1084 (sai thứ tự, chồng mã khác)"
+SAB,LCTT,14,code_dropped,"00 y=1051 (sai thứ tự, chồng mã khác)"
+SAB,LCTT,14,two_numbers_same_cell,12: (26.981.107.792) | 5.141.720.165.296
+SAB,LCTT,14,two_numbers_same_cell,12: 123.176.401.221 | 5.671.325.037.685
+SAB,LCTT,15,code_dropped,"70 y=1632 (sai thứ tự, chồng mã khác)"
+SAB,LCTT,15,code_dropped,"60 y=1455 (sai thứ tự, chồng mã khác)"
+SAB,LCTT,15,code_dropped,"50 y=1385 (sai thứ tự, chồng mã khác)"
+SAB,LCTT,15,code_dropped,"40 y=1309 (sai thứ tự, chồng mã khác)"
+SAB,LCTT,15,code_dropped,"30 y=1005 (sai thứ tự, chồng mã khác)"
+SAB,LCTT,15,code_repaired,25 -> 26 (giữa 25 và 27)
+SAB,LCTT,15,two_numbers_same_cell,26: (15.691.824.020) | 146.777.742.691
+MSN,CDKT,11,code_unreadable,y=2217
+MSN,LCTT,15,two_numbers_same_cell,13: (3.824.067) | 8.619.765
+MSN,LCTT,15,two_numbers_same_cell,13: 4.183.054 | 17.895.563
+MSN,LCTT,16,two_numbers_same_cell,31: 75.589 | 2.747.005
+MWG,CDKT,7,code_dropped,"136 y=964 (sai thứ tự, chồng mã khác)"
+MWG,KQKD,9,code_repaired,2? -> 22 (giữa 21 và 24)
+MWG,KQKD,9,code_repaired,2? -> 23 (giữa 21 và 24)
+MWG,LCTT,11,code_repaired,3? -> 33 (giữa 32 và 34)
+GAS,CDKT,10,code_dropped,"410 y=1645 (sai thứ tự, chồng mã khác)"
+GAS,CDKT,10,code_unreadable,y=1685
+PLX,CDKT,6,code_dropped,"100 y=607 (sai thứ tự, chồng mã khác)"
+PLX,CDKT,6,code_dropped,"100 y=569 (sai thứ tự, chồng mã khác)"
+PLX,CDKT,7,code_dropped,"270 y=1778 (sai thứ tự, chồng mã khác)"
+PLX,CDKT,7,code_dropped,"270 y=1740 (sai thứ tự, chồng mã khác)"
+PLX,CDKT,7,code_dropped,"200 y=541 (sai thứ tự, chồng mã khác)"
+PLX,CDKT,7,code_dropped,"200 y=506 (sai thứ tự, chồng mã khác)"
+PLX,CDKT,9,code_dropped,"440 y=1249 (sai thứ tự, chồng mã khác)"
+PLX,CDKT,9,code_dropped,"410 y=1207 (sai thứ tự, chồng mã khác)"
+PLX,KQKD,10,code_dropped,"50 y=1575 (sai thứ tự, chồng mã khác)"
+PLX,KQKD,10,code_dropped,"50 y=1538 (sai thứ tự, chồng mã khác)"
+PLX,KQKD,10,code_dropped,"11 y=765 (sai thứ tự, chồng mã khác)"
+PLX,KQKD,10,code_dropped,"10 y=721 (sai thứ tự, chồng mã khác)"
+PLX,KQKD,10,code_dropped,"10 y=683 (sai thứ tự, chồng mã khác)"
+PLX,LCTT,12,code_dropped,"20 y=1628 (sai thứ tự, chồng mã khác)"
+PLX,LCTT,12,code_dropped,"20 y=1589 (sai thứ tự, chồng mã khác)"
+PLX,LCTT,12,code_dropped,"08 y=1003 (sai thứ tự, chồng mã khác)"
+PLX,LCTT,12,two_numbers_same_cell,13: 50.000.000 | 6.600.873.047.325
+PLX,LCTT,13,code_dropped,"40 y=1373 (sai thứ tự, chồng mã khác)"
+PLX,LCTT,14,code_dropped,"60 y=644 (sai thứ tự, chồng mã khác)"
+VHM,CDKT,14,code_unreadable,y=1401
+VHM,CDKT,14,two_numbers_same_cell,38: 4.404.937 | 124.910.100
+VHM,CDKT,14,two_numbers_same_cell,38: 8.429.883 | 117.395.914
+VHM,CDKT,14,two_numbers_same_cell,150: 93.304.499 | 1978.395
+VHM,CDKT,14,two_numbers_same_cell,150: 28.204.901 | 1.076.963
+VHM,CDKT,14,two_numbers_same_cell,150: 93.304.499 | 2.397.303
+VHM,CDKT,14,two_numbers_same_cell,150: 28.204.901 | 1.230.545
+VHM,CDKT,15,two_numbers_same_cell,232: 18.724.094 | (2.804.697)
+VHM,CDKT,15,two_numbers_same_cell,232: 19.137.718 | (2.221.255)
+VHM,CDKT,15,two_numbers_same_cell,260: 72.737.659 | 4.100.653
+VHM,CDKT,15,two_numbers_same_cell,260: 45.011.920 | 2.875.918
+VHM,CDKT,15,two_numbers_same_cell,260: 72.737.659 | 1.000.778
+VHM,CDKT,15,two_numbers_same_cell,260: 45.011.920 | 1.182.429
+VHM,CDKT,15,two_numbers_same_cell,260: 72.737.659 | 67.341.923
+VHM,CDKT,15,two_numbers_same_cell,260: 45.011.920 | 40.471.695
+VHM,CDKT,17,two_numbers_same_cell,421a: 167.200.815 | 35.443.426
+VHM,CDKT,17,two_numbers_same_cell,421a: 133.386.779 | 33.819.036
+DHG,CDKT,9,code_dropped,"10 y=1420 (sai thứ tự, chồng mã khác)"
+DHG,KQKD,10,code_dropped,"00 y=1251 (sai thứ tự, chồng mã khác)"
+DHG,KQKD,10,code_dropped,"60 y=1212 (sai thứ tự, chồng mã khác)"
+DHG,KQKD,10,code_dropped,"30 y=979 (sai thứ tự, chồng mã khác)"
+DHG,KQKD,10,code_dropped,"10 y=638 (sai thứ tự, chồng mã khác)"
+DHG,LCTT,11,code_dropped,"21 y=1276 (sai thứ tự, chồng mã khác)"
+DHG,LCTT,11,code_dropped,"21 y=1241 (sai thứ tự, chồng mã khác)"
+DHG,LCTT,11,code_dropped,"04 y=734 (sai thứ tự, chồng mã khác)"
+DHG,LCTT,11,code_dropped,"24 y=700 (sai thứ tự, chồng mã khác)"
+DHG,LCTT,11,code_unreadable,y=867
+DHG,LCTT,11,two_numbers_same_cell,60: 62.857.547.612 | (286.210.559)
+DHG,LCTT,11,two_numbers_same_cell,60: 94.134.026.358 | (62.526.004)
+DHG,LCTT,12,value_columns_not_found,columns=[]
+HAH,CDKT,10,number_outside_columns,2122.285.
+HAH,CDKT,12,two_numbers_same_cell,411: 1.688.612.120.000 | 1.688.612.120.000
+HAH,CDKT,12,two_numbers_same_cell,411: 1.213.430.910.000 | 1.213.430.910.000
+HAH,CDKT,12,number_outside_columns,8.713.61
+HAH,KQKD,13,two_numbers_same_cell,50: 1.723.536.488.865 | 322.641.332.018
+HAH,KQKD,13,two_numbers_same_cell,50: 977.289.020.38 | 177.062.808.922
+REE,CDKT,11,number_without_code,143.0
+REE,LCTT,15,code_repaired,36 -> 35 (giữa 34 và 36)

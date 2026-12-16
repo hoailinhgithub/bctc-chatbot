@@ -1,0 +1,8 @@
+# Gói cần để CHẠY giao diện và chatbot (cũng là gói cài trong Docker)
+google-genai==3.9.0
+openai==3.71.0
+pandas==3.1.2
+python-dotenv==1.2.4
+PyYAML==6.0.5
+sqlglot==30.40.0
+streamlit==1.68.0

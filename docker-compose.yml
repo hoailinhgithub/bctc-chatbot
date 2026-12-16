@@ -1,0 +1,8 @@
+# Chạy: docker compose up --build    Dừng: docker compose down
+services:
+  app:
+    build: .
+    ports:
+      - "8501:8501"
+    env_file: .env   # LLM_PROVIDER, key và tên model; file này không vào image
+    restart: unless-stopped

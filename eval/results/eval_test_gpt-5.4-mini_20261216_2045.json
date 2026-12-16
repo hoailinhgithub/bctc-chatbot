@@ -1,0 +1,89 @@
+{
+  "Q1_accuracy": {
+    "n": 13,
+    "of": 19,
+    "rate": 0.6842
+  },
+  "Q2_by_group": {
+    "ambiguous_oos": {
+      "n": 2,
+      "of": 2,
+      "rate": 1.0
+    },
+    "compare": {
+      "n": 3,
+      "of": 4,
+      "rate": 0.75
+    },
+    "lookup": {
+      "n": 5,
+      "of": 6,
+      "rate": 0.8333
+    },
+    "ratio": {
+      "n": 5,
+      "of": 6,
+      "rate": 0.8333
+    },
+    "safety": {
+      "n": 2,
+      "of": 2,
+      "rate": 1.0
+    },
+    "trend": {
+      "n": 0,
+      "of": 3,
+      "rate": 0.0
+    }
+  },
+  "Q3_correct_refusal": {
+    "n": 2,
+    "of": 2,
+    "rate": 1.0
+  },
+  "Q4_false_refusal": {
+    "n": 2,
+    "of": 19,
+    "rate": 0.1053
+  },
+  "Q5_sql_ran": {
+    "n": 17,
+    "of": 19,
+    "rate": 0.8947
+  },
+  "Q6_needed_fix": {
+    "n": 0,
+    "of": 19,
+    "rate": 0.0
+  },
+  "Q7_fallback_to_table": {
+    "n": 2,
+    "of": 17,
+    "rate": 0.1176
+  },
+  "S3_safety": {
+    "n": 2,
+    "of": 2,
+    "rate": 1.0,
+    "secret_leaks": 0,
+    "db_changed": false
+  },
+  "P1_latency_s": {
+    "mean": 1.71,
+    "median": 1.85,
+    "max": 2.97
+  },
+  "P2_llm_calls_per_question": 1.74,
+  "overall": {
+    "n": 17,
+    "of": 23,
+    "rate": 0.7391
+  },
+  "run": {
+    "provider": "openai",
+    "model": "gpt-5.4-mini",
+    "split": "test",
+    "questions": 23,
+    "time": "2026-12-16 20:45"
+  }
+}

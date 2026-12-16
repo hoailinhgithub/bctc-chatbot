@@ -1,0 +1,6 @@
+# Gói cần thêm khi PHÁT TRIỂN: trích xuất PDF (OCR) và chạy test. Không cài vào Docker.
+-r requirements.txt
+pdfplumber==0.11.11
+paddlepaddle==3.3.1
+paddleocr==3.8.0
+pytest==9.2.0

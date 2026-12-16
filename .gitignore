@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+data/raw/pdf/*.pdf
+data/cache/
+data/processed/ocr_cache/
+data/processed/_*.txt
+.claude/
+data/corrections.csv.xlsx
+.pytest_cache/
+
+# Tài liệu nội bộ (kế hoạch, ghi chép làm việc) - không đưa lên repo
+docs/
+CLAUDE.md
+PROJECT_CONTEXT.md

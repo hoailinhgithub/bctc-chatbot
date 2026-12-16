@@ -1,0 +1,55 @@
+statement,item_code,standard_name,parent_code
+CDKT,100,Tài sản ngắn hạn,270
+CDKT,110,Tiền và các khoản tương đương tiền,100
+CDKT,111,Tiền,110
+CDKT,112,Các khoản tương đương tiền,110
+CDKT,120,Đầu tư tài chính ngắn hạn,100
+CDKT,130,Các khoản phải thu ngắn hạn,100
+CDKT,140,Hàng tồn kho,100
+CDKT,141,Hàng tồn kho (giá gốc),140
+CDKT,149,Dự phòng giảm giá hàng tồn kho,140
+CDKT,150,Tài sản ngắn hạn khác,100
+CDKT,200,Tài sản dài hạn,270
+CDKT,210,Các khoản phải thu dài hạn,200
+CDKT,220,Tài sản cố định,200
+CDKT,230,Bất động sản đầu tư,200
+CDKT,240,Tài sản dở dang dài hạn,200
+CDKT,250,Đầu tư tài chính dài hạn,200
+CDKT,260,Tài sản dài hạn khác,200
+CDKT,270,Tổng cộng tài sản,
+CDKT,300,Nợ phải trả,440
+CDKT,310,Nợ ngắn hạn,300
+CDKT,330,Nợ dài hạn,300
+CDKT,400,Vốn chủ sở hữu,440
+CDKT,410,Vốn chủ sở hữu (vốn và các quỹ),400
+CDKT,411,Vốn góp của chủ sở hữu,410
+CDKT,430,Nguồn kinh phí và quỹ khác,400
+CDKT,440,Tổng cộng nguồn vốn,
+KQKD,01,Doanh thu bán hàng và cung cấp dịch vụ,10
+KQKD,02,Các khoản giảm trừ doanh thu,10
+KQKD,10,Doanh thu thuần về bán hàng và cung cấp dịch vụ,20
+KQKD,11,Giá vốn hàng bán,20
+KQKD,20,Lợi nhuận gộp về bán hàng và cung cấp dịch vụ,30
+KQKD,21,Doanh thu hoạt động tài chính,30
+KQKD,22,Chi phí tài chính,30
+KQKD,23,Trong đó: chi phí lãi vay,22
+KQKD,24,Phần lãi hoặc lỗ trong công ty liên doanh liên kết,30
+KQKD,25,Chi phí bán hàng,30
+KQKD,26,Chi phí quản lý doanh nghiệp,30
+KQKD,30,Lợi nhuận thuần từ hoạt động kinh doanh,50
+KQKD,31,Thu nhập khác,40
+KQKD,32,Chi phí khác,40
+KQKD,40,Lợi nhuận khác,50
+KQKD,50,Tổng lợi nhuận kế toán trước thuế,60
+KQKD,51,Chi phí thuế TNDN hiện hành,60
+KQKD,52,Chi phí thuế TNDN hoãn lại,60
+KQKD,60,Lợi nhuận sau thuế thu nhập doanh nghiệp,
+KQKD,61,Lợi nhuận sau thuế của cổ đông công ty mẹ,60
+KQKD,62,Lợi nhuận sau thuế của cổ đông không kiểm soát,60
+LCTT,20,Lưu chuyển tiền thuần từ hoạt động kinh doanh,50
+LCTT,30,Lưu chuyển tiền thuần từ hoạt động đầu tư,50
+LCTT,40,Lưu chuyển tiền thuần từ hoạt động tài chính,50
+LCTT,50,Lưu chuyển tiền thuần trong kỳ,70
+LCTT,60,Tiền và tương đương tiền đầu kỳ,70
+LCTT,61,Ảnh hưởng của thay đổi tỷ giá hối đoái,70
+LCTT,70,Tiền và tương đương tiền cuối kỳ,
